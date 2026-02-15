@@ -1,0 +1,14 @@
+name: athena-auth
+version: 0.1.0
+authors: [Manus AI]
+description: Authentication component for Athena Framework
+crystal: 1.11.2
+license: MIT
+dependencies:
+  athena:
+    github: athena-framework/athena
+    version: ~> 0.18
+  jennifer:
+    github: imdrasil/jennifer.cr
+  crypto:
+    github: crystal-lang/crypto
